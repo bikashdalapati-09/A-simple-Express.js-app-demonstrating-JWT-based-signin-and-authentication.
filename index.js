@@ -59,9 +59,9 @@ app.get("/signin", function(req, res){
     res.json({
         value : ALL_USERS.filter(function(value){
             if(value.username == username){
-                return false
+                return true
             }else{
-                return true;
+                return false;
             }
         })
     })
